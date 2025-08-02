@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "name": "Camisa Preta",
+    "price": 79.9,
+    "description": "Camisa 100% algodão, confortável e estilosa."
+  },
+  {
+    "id": 2,
+    "name": "Tênis Esportivo",
+    "price": 249.9,
+    "description": "Ideal para corrida ou caminhada. Super leve."
+  },
+  {
+    "id": 3,
+    "name": "Relógio Digital",
+    "price": 199.0,
+    "description": "Design moderno e resistente à água."
+  }
+]
